@@ -41,6 +41,11 @@ aside a {
 	color: #4dc9e2;
 	font-weight: bold;
 	text-decoration: none;
+	border-radius: 2rem;
+}
+
+aside a.current {
+	border: 2px solid #092c44;
 }
 
 aside a:hover {
@@ -55,16 +60,30 @@ main {
 	margin: 170px auto;
 }
 
+main.desk2 {
+	transform: rotate(2deg);
+	transform-box: content-box;
+}
+
 section {
 	position: relative;
 	z-index: 2;
 	width: 100%;
 	height: 100%;
 	padding-top: 44px;
-	background-color: #486f99;
-	background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
 	border: 7px solid #092c44;
 	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+section.desk1 {
+	background-color: #486f99;
+	background-image: url("https://www.transparenttextures.com/patterns/brushed-alum-dark.png");
+}
+
+section.desk2 {
+	padding-top: 32px;
+	background-color: #486f99;
+	background-image: url("https://www.transparenttextures.com/patterns/retina-wood.png");
 }
 
 .notebook {
@@ -72,9 +91,24 @@ section {
 	height: 205px;
 	margin: 0 auto;
 	background-color: #cde1f9;
+	background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png");
 	border-left: 6px solid #236997;
 	padding: 34px 16px 20px 22px;
 	transform: rotate(-4deg);
+	box-shadow:
+		inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
+		0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.notebook2 {
+	width: 170px;
+	height: 205px;
+	margin: 0 20% 0;
+	background-color: #cde1f9;
+	background-image: url("https://www.transparenttextures.com/patterns/cream-paper.png");
+	border-left: 6px solid #236997;
+	padding: 12px 16px 20px 22px;
+	transform: rotate(-7deg);
 	box-shadow:
 		inset 14px 0 18px -10px rgba(0, 0, 0, 0.4),
 		0 6px 14px rgba(0, 0, 0, 0.4);
@@ -97,6 +131,10 @@ footer p {
 	margin: 4px 0;
 }
 
+p.subtext {
+	font-size: small;
+}
+
 .drawer {
 	position: absolute;
 	z-index: 1;
@@ -116,8 +154,23 @@ footer p {
 	transition: transform 0.4s ease;
 }
 
-#top-drawer:hover {
+#top-drawer:hover,
+#top-drawer:focus-within {
 	transform: translateY(-145px);
+}
+
+#top-drawer2 {
+	width: 300px;
+	height: 140px;
+	left: 80px;
+	top: -24px;
+	padding-top: 16px;
+	transition: transform 0.4s ease;
+}
+
+#top-drawer2:hover,
+#top-drawer2:focus-within {
+	transform: translateY(-100px);
 }
 
 #left-drawer {
@@ -126,12 +179,41 @@ footer p {
 	left: -24px;
 	top: 25px;
 	transition: transform 0.4s ease;
-	padding-left: 18px;
-	padding-right: 32px;
+	padding-left: 16px;
+	padding-right: 44px;
 }
 
-#left-drawer:hover {
+#left-drawer:hover,
+#left-drawer:focus-within {
 	transform: translateX(-135px);
+}
+
+#bottom-drawer {
+	width: 350px;
+	height: 260px;
+	left: 60px;
+	bottom: -24px;
+	padding-bottom: 16px;
+	transition: transform 0.4s ease;
+}
+
+#bottom-drawer:hover,
+#bottom-drawer:focus-within {
+	transform: translateY(165px);
+}
+
+#bottom-drawer2 {
+	width: 350px;
+	height: 120px;
+	left: 60px;
+	bottom: -24px;
+	padding-bottom: 16px;
+	transition: transform 0.4s ease;
+}
+
+#bottom-drawer2:hover,
+#bottom-drawer2:focus-within {
+	transform: translateY(80px);
 }
 
 article h2,
@@ -151,6 +233,10 @@ ul {
 	font-size: xx-small;
 }
 
+ul.desk2 {
+	font-size: small;
+}
+
 figure img {
 	width: 100%;
 	height: 100%;
@@ -159,8 +245,22 @@ figure img {
 	margin: 0 auto;
 }
 
+figure.desk1 img {
+	transform: scale(1.5);
+	margin-top: 24px;
+	padding-bottom: 18px;
+}
+
+figure.desk2 img {
+	left: 24px;
+	transform: rotate(3deg) scale(1.4);
+	margin-top: 24px;
+	padding-bottom: 16px;
+}
+
 figcaption {
 	font-size: 0.8rem;
+	font-weight: 1000;
 	margin-top: 4px;
 }
 
@@ -178,6 +278,11 @@ figcaption {
 	font-size: 0.8rem;
 	border-radius: 1rem;
 	padding: auto 2rem;
+}
+
+time {
+	font-family: monospace;
+	font-size: small;
 }
 
 a {
